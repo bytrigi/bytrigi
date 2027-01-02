@@ -8,7 +8,25 @@
 
 </div>
 
-I'm a Multiplatform App Development (DAM) student, and I build software for problems I run into myself: a calendar that didn't exist on Windows, saved Reels I never went back to, a car dashboard I wanted to design my own way.
+<h3 align="center">I build software for problems I run into myself.</h3>
+<p align="center">I'm a Multiplatform App Development (DAM) student, and most of my projects start the same way:</p>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top">
+<img src="./assets/intro/calendar.svg" alt="Calendar" width="64">
+<p><strong>A calendar that didn't exist</strong><br>I wanted my iCloud calendar on Windows, so I made Dayly.</p>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="./assets/intro/saved.svg" alt="Saved video" width="64">
+<p><strong>Reels I never went back to</strong><br>ReelsumerBot turns them into notes I can search.</p>
+</td>
+<td width="33%" align="center" valign="top">
+<img src="./assets/intro/gauge.svg" alt="Gauge" width="64">
+<p><strong>A car dashboard of my own</strong><br>CoreDash lets me design the gauges my way.</p>
+</td>
+</tr>
+</table>
 
 ## Projects
 
@@ -74,35 +92,44 @@ What I'm working on now. Most of this code isn't public yet.
 
 ## Tech stack
 
-**Languages**
-
-<img src="./assets/stack/java.svg" alt="Java" height="34">
-<img src="./assets/stack/python.svg" alt="Python" height="34">
-<img src="./assets/stack/javascript.svg" alt="JavaScript" height="34">
-<img src="./assets/stack/sql.svg" alt="SQL" height="34">
-<img src="./assets/stack/c.svg" alt="C" height="34">
-
-**Mobile and desktop**
-
-<img src="./assets/stack/react-native.svg" alt="React Native" height="34">
-<img src="./assets/stack/expo.svg" alt="Expo" height="34">
-<img src="./assets/stack/javafx.svg" alt="JavaFX" height="34">
-<img src="./assets/stack/electron.svg" alt="Electron" height="34">
-
-**Backend and integrations**
-
-<img src="./assets/stack/fastapi.svg" alt="FastAPI" height="34">
-<img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="34">
-<img src="./assets/stack/notion.svg" alt="Notion API" height="34">
-<img src="./assets/stack/bluetooth.svg" alt="Bluetooth LE" height="34">
-<img src="./assets/stack/llm.svg" alt="LLMs and vision" height="34">
-
-**Currently learning**
-
-<img src="./assets/stack/typescript.svg" alt="TypeScript" height="34">
-<img src="./assets/stack/spring-boot.svg" alt="Spring Boot" height="34">
-<img src="./assets/stack/swift.svg" alt="Swift" height="34">
+<table>
+<tr>
+<td><strong>Languages</strong></td>
+<td><img src="./assets/stack/java.svg" alt="Java" height="34"> <img src="./assets/stack/python.svg" alt="Python" height="34"> <img src="./assets/stack/javascript.svg" alt="JavaScript" height="34"> <img src="./assets/stack/sql.svg" alt="SQL" height="34"> <img src="./assets/stack/c.svg" alt="C" height="34"></td>
+</tr>
+<tr>
+<td><strong>Mobile and desktop</strong></td>
+<td><img src="./assets/stack/react-native.svg" alt="React Native" height="34"> <img src="./assets/stack/expo.svg" alt="Expo" height="34"> <img src="./assets/stack/javafx.svg" alt="JavaFX" height="34"> <img src="./assets/stack/electron.svg" alt="Electron" height="34"></td>
+</tr>
+<tr>
+<td><strong>Backend and integrations</strong></td>
+<td><img src="./assets/stack/fastapi.svg" alt="FastAPI" height="34"> <img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="34"> <img src="./assets/stack/notion.svg" alt="Notion API" height="34"> <img src="./assets/stack/bluetooth.svg" alt="Bluetooth LE" height="34"> <img src="./assets/stack/llm.svg" alt="LLMs and vision" height="34"></td>
+</tr>
+<tr>
+<td><strong>Currently learning</strong></td>
+<td><img src="./assets/stack/typescript.svg" alt="TypeScript" height="34"> <img src="./assets/stack/spring-boot.svg" alt="Spring Boot" height="34"> <img src="./assets/stack/swift.svg" alt="Swift" height="34"></td>
+</tr>
+</table>
 
 ## Off the clock
 
-Working on cars, chasing lap times in Assetto Corsa, making beats and DJing, or at Riazor watching Dépor.
+<table>
+<tr>
+<td width="25%" align="center" valign="top">
+<img src="./assets/off-the-clock/cars.svg" alt="Brake disc and caliper" width="100%">
+<p><strong>Cars</strong><br>Wrenching and hunting for parts</p>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="./assets/off-the-clock/sim-racing.svg" alt="Racing steering wheel" width="100%">
+<p><strong>Sim racing</strong><br>Chasing lap times in Assetto Corsa</p>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="./assets/off-the-clock/beats.svg" alt="Audio waveform" width="100%">
+<p><strong>Music</strong><br>Making beats and DJing</p>
+</td>
+<td width="25%" align="center" valign="top">
+<img src="./assets/off-the-clock/riazor.svg" alt="Blue and white striped football shirt" width="100%">
+<p><strong>Dépor</strong><br>Match days at Riazor</p>
+</td>
+</tr>
+</table>

@@ -58,8 +58,8 @@ What I'm working on now. Most of this code isn't public yet.
 ## Off the clock
 
 <p align="center">
-<img src="./assets/off-the-clock/cars.svg" alt="Cars: wrenching and hunting for parts" width="400">
-<img src="./assets/off-the-clock/sim-racing.svg" alt="Sim racing: lap times in Assetto Corsa" width="400">
-<img src="./assets/off-the-clock/beats.svg" alt="Music: making beats and DJing" width="400">
-<img src="./assets/off-the-clock/riazor.svg" alt="Dépor: match days at Riazor" width="400">
+<img src="./assets/off-the-clock/cars.svg" alt="Cars: wrenching and hunting for parts" width="420">
+<img src="./assets/off-the-clock/sim-racing.svg" alt="Sim racing: lap times in Assetto Corsa" width="420">
+<img src="./assets/off-the-clock/beats.svg" alt="Music: making beats and DJing" width="420">
+<img src="./assets/off-the-clock/riazor.svg" alt="Dépor: match days at Riazor" width="420">
 </p>

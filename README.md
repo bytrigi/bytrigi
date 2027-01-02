@@ -31,12 +31,12 @@
 What I'm working on now. Most of this code isn't public yet.
 
 <p align="center">
-<img src="./assets/projects/coredash.webp" alt="CoreDash: Shows live engine data from a Bluetooth OBD-II adapter on gauges you design yourself. I&#x27;m also building a community gallery to publish dashboards and find others made for your car." width="400">
-<img src="./assets/projects/spotify-sync.webp" alt="Spotify Local Sync: Keeps the MP3s I play as Spotify local files in step between my computer and my iPhone, through my own server. Files are compared by hash, so only what&#x27;s new gets transferred." width="400">
-<img src="./assets/projects/pitwall.webp" alt="PitWall: Next races, schedules and standings on the desktop, including F1, MotoGP, WEC and WRC. Small Python scrapers fill in where I found no suitable public API." width="400">
-<img src="./assets/projects/wallinted.webp" alt="Wallinted: Takes photos of something you want to sell, writes the listing with AI, and fills in the Wallapop and Vinted forms for you to review before publishing." width="400">
-<img src="./assets/projects/finance.webp" alt="AI finance assistant: Log an expense or ask about your balance in plain language, with Notion as the database." width="400">
-<a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/projects/fit-tracker.webp" alt="Fit Tracker: Shows the day&#x27;s workout and lets me tick off exercises as I go, backed by my own API." width="400"></a>
+<img src="./assets/projects/coredash.webp" alt="CoreDash: Shows live engine data from a Bluetooth OBD-II adapter on gauges you design yourself. I&#x27;m also building a community gallery to publish dashboards and find others made for your car." width="420">
+<img src="./assets/projects/spotify-sync.webp" alt="Spotify Local Sync: Keeps the MP3s I play as Spotify local files in step between my computer and my iPhone, through my own server. Files are compared by hash, so only what&#x27;s new gets transferred." width="420">
+<img src="./assets/projects/pitwall.webp" alt="PitWall: Next races, schedules and standings on the desktop, including F1, MotoGP, WEC and WRC. Small Python scrapers fill in where I found no suitable public API." width="420">
+<img src="./assets/projects/wallinted.webp" alt="Wallinted: Takes photos of something you want to sell, writes the listing with AI, and fills in the Wallapop and Vinted forms for you to review before publishing." width="420">
+<img src="./assets/projects/finance.webp" alt="AI finance assistant: Log an expense or ask about your balance in plain language, with Notion as the database." width="420">
+<a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/projects/fit-tracker.webp" alt="Fit Tracker: Shows the day&#x27;s workout and lets me tick off exercises as I go, backed by my own API." width="420"></a>
 </p>
 
 <p align="right" ><strong>Fit Tracker:</strong> <a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App">code</a></p>

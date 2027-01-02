@@ -12,6 +12,7 @@
 <p align="center">I'm a Multiplatform App Development (DAM) student, and most of my projects start the same way:</p>
 
 </div>
+</div>
 
 <p align="center">
 <img src="./assets/intro/calendar.webp" alt="A calendar that didn't exist: I wanted my iCloud calendar on Windows, so I made Dayly." width="276">

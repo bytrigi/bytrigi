@@ -2,8 +2,8 @@
 
 <img src="./assets/banner.svg" alt="Adrián Trigo, mobile and backend developer based in A Coruña, Spain" width="100%">
 
-<a href="https://portfolio.bytrigi.dev"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="42"></a>
-<a href="https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="42"></a>
+<a href="https://portfolio.bytrigi.dev" target="_blank" rel="noopener noreferrer"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="42"></a>
+<a href="https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356" target="_blank" rel="noopener noreferrer"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="42"></a>
 <a href="mailto:bytrigi@bytrigi.dev"><img src="./assets/links/email.svg" alt="Email" height="42"></a>
 
 </div>

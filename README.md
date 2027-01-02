@@ -20,8 +20,8 @@
 ## Projects
 
 <p align="center">
-<a href="https://github.com/bytrigi/Dayly"><img src="./assets/projects/dayly.webp" alt="Dayly: An iOS-style calendar with tasks and notes. It syncs both ways with iCloud, including recurring events, and keeps working offline." width="400"></a>
-<a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/projects/reelsumer.webp" alt="ReelsumerBot: A Telegram bot that transcribes a Reel, reads the text and code on screen, and files a structured note in Notion by topic." width="400"></a>
+<a href="https://github.com/bytrigi/Dayly"><img src="./assets/projects/dayly.webp" alt="Dayly: An iOS-style calendar with tasks and notes. It syncs both ways with iCloud, including recurring events, and keeps working offline." width="420"></a>
+<a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/projects/reelsumer.webp" alt="ReelsumerBot: A Telegram bot that transcribes a Reel, reads the text and code on screen, and files a structured note in Notion by topic." width="420"></a>
 </p>
 
 <p align="center"><strong>Dayly:</strong> <a href="https://dayly.bytrigi.dev">website</a>, <a href="https://github.com/bytrigi/Dayly">code</a> &nbsp;·&nbsp; <strong>ReelsumerBot:</strong> <a href="https://github.com/bytrigi/ReelsumerBot">code</a></p>

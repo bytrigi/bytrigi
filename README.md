@@ -12,9 +12,9 @@
 <p align="center">I'm a Multiplatform App Development (DAM) student, and most of my projects start the same way:</p>
 
 <p align="center">
-<img src="./assets/intro/calendar.webp" alt="A calendar that didn't exist: I wanted my iCloud calendar on Windows, so I made Dayly." width="272">
-<img src="./assets/intro/saved.webp" alt="Reels I never went back to: ReelsumerBot turns them into notes I can search." width="272">
-<img src="./assets/intro/gauge.webp" alt="A car dashboard of my own: CoreDash lets me design the gauges my way." width="272">
+<img src="./assets/intro/calendar.webp" alt="A calendar that didn't exist: I wanted my iCloud calendar on Windows, so I made Dayly." width="276">
+<img src="./assets/intro/saved.webp" alt="Reels I never went back to: ReelsumerBot turns them into notes I can search." width="276">
+<img src="./assets/intro/gauge.webp" alt="A car dashboard of my own: CoreDash lets me design the gauges my way." width="276">
 </p>
 
 ## Projects

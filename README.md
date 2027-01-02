@@ -11,6 +11,8 @@
 <h3 align="center">I build software for problems I run into myself.</h3>
 <p align="center">I'm a Multiplatform App Development (DAM) student, and most of my projects start the same way:</p>
 
+</div>
+
 <p align="center">
 <img src="./assets/intro/calendar.webp" alt="A calendar that didn't exist: I wanted my iCloud calendar on Windows, so I made Dayly." width="276">
 <img src="./assets/intro/saved.webp" alt="Reels I never went back to: ReelsumerBot turns them into notes I can search." width="276">

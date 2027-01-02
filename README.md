@@ -2,11 +2,9 @@
 
 <img src="./assets/banner.svg" alt="Adrián Trigo, mobile and backend developer based in A Coruña, Spain" width="100%">
 
-<br><br>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0c1117?style=for-the-badge&logo=googlechrome&logoColor=ffb224)](https://portfolio.bytrigi.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0c1117?style=for-the-badge)](https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356)
-[![Email](https://img.shields.io/badge/Email-0c1117?style=for-the-badge&logo=gmail&logoColor=ffb224)](mailto:adritrg28@gmail.com)
+<a href="https://portfolio.bytrigi.dev"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="42"></a>
+<a href="https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="42"></a>
+<a href="mailto:adritrg28@gmail.com"><img src="./assets/links/email.svg" alt="Email" height="42"></a>
 
 </div>
 
@@ -14,38 +12,96 @@ I'm a Multiplatform App Development (DAM) student, and I build software for prob
 
 ## Projects
 
-### [Dayly](https://github.com/bytrigi/Dayly)
-
-An iOS-style calendar for Windows, with tasks and notes. It syncs both ways with iCloud over CalDAV, including recurring events, and keeps working offline.
-
-`Electron` `React` `IndexedDB` `CalDAV` · [Website](https://dayly.bytrigi.dev) · [Download for Windows](https://github.com/bytrigi/Dayly/releases/latest)
-
-### [ReelsumerBot](https://github.com/bytrigi/ReelsumerBot)
-
-Send it an Instagram Reel or carousel on Telegram and it writes you a structured note in Notion. It transcribes the audio with Whisper, reads the on-screen text and code with a vision model, and files the note by topic.
-
-`Python` `Whisper` `LLM vision` `Telegram API` `Notion API`
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/bytrigi/Dayly"><img src="./assets/projects/dayly.webp" alt="Dayly: iCloud calendar for Windows" width="100%"></a>
+<p>An iOS-style calendar with tasks and notes. It syncs both ways with iCloud, including recurring events, and keeps working offline.</p>
+<p><code>Electron</code> <code>React</code> <code>IndexedDB</code> <code>CalDAV</code></p>
+<p><a href="https://dayly.bytrigi.dev">Website</a> · <a href="https://github.com/bytrigi/Dayly/releases/latest">Download</a> · <a href="https://github.com/bytrigi/Dayly">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/projects/reelsumer.webp" alt="ReelsumerBot: Instagram Reels to Notion notes" width="100%"></a>
+<p>A Telegram bot that transcribes a Reel, reads the text and code on screen, and files a structured note in Notion by topic.</p>
+<p><code>Python</code> <code>Whisper</code> <code>LLM vision</code> <code>Notion API</code></p>
+<p><a href="https://github.com/bytrigi/ReelsumerBot">Code</a></p>
+</td>
+</tr>
+</table>
 
 ## In the garage
 
 What I'm working on now. Most of this code isn't public yet.
 
-- **CoreDash:** turns a phone into a digital dashboard for your car. It reads live engine data from a Bluetooth OBD-II adapter, and a built-in editor lets you design your own gauges. I'm also building a community gallery where drivers can publish their dashboards and find others made for their car.<br>`React Native` `TypeScript` `Bluetooth LE` `OBD-II`
-- **PitWall:** a macOS app with desktop widgets for next races, schedules and standings across nine championships, including F1, MotoGP, WEC and WRC. Small Python scrapers fill in where I found no suitable public API.<br>`Swift` `SwiftUI` `WidgetKit` `Python`
-- **Spotify Local Sync:** keeps the MP3s I play as Spotify local files in step between my computer and my iPhone. It's three pieces: a Spring Boot server, a JavaFX desktop client and a SwiftUI iOS app. They compare files by hash, so only what's new gets transferred.<br>`Java` `Spring Boot` `JavaFX` `SwiftUI`
-- **Wallinted:** takes photos of something you want to sell, writes the listing with AI, and fills in the Wallapop and Vinted forms for you to review before publishing.<br>`React Native` `TypeScript` `LLM vision`
-- **AI finance assistant:** log expenses and ask about your balance by voice or chat, with Notion as the database.<br>`React Native` `Python` `Notion API`
-- **[Fit Tracker](https://github.com/bytrigi/Frontend-Fit-Tracker-App):** follows my daily gym routine, backed by my own API.<br>`React Native` `FastAPI` `PostgreSQL`
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/coredash.webp" alt="CoreDash: your phone as a car dashboard" width="100%">
+<p>Reads live engine data from a Bluetooth OBD-II adapter and shows it on gauges you design in a built-in editor. I'm also building a community gallery where drivers can publish their dashboards and find others made for their car.</p>
+<p><code>React Native</code> <code>TypeScript</code> <code>Bluetooth LE</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/spotify-sync.webp" alt="Spotify Local Sync: my MP3s on every device" width="100%">
+<p>Keeps the MP3s I play as Spotify local files in step between my computer and my iPhone, through my own server. Files are compared by hash, so only what's new gets transferred.</p>
+<p><code>Java</code> <code>Spring Boot</code> <code>JavaFX</code> <code>SwiftUI</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/pitwall.webp" alt="PitWall: race widgets for macOS covering nine championships" width="100%">
+<p>Next races, schedules and standings on the desktop, including F1, MotoGP, WEC and WRC. Small Python scrapers fill in where I found no suitable public API.</p>
+<p><code>SwiftUI</code> <code>WidgetKit</code> <code>Python</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="./assets/projects/wallinted.webp" alt="Wallinted: one set of photos, two marketplaces" width="100%">
+<p>Takes photos of something you want to sell, writes the listing with AI, and fills in the Wallapop and Vinted forms for you to review before publishing.</p>
+<p><code>React Native</code> <code>TypeScript</code> <code>LLM vision</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="./assets/projects/finance.webp" alt="AI finance assistant: log expenses by voice or chat" width="100%">
+<p>Log an expense or ask about your balance in plain language, with Notion as the database.</p>
+<p><code>React Native</code> <code>Python</code> <code>Notion API</code></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/projects/fit-tracker.webp" alt="Fit Tracker: daily gym routine" width="100%"></a>
+<p>Shows the day's workout and lets me tick off exercises as I go, backed by my own API.</p>
+<p><code>React Native</code> <code>FastAPI</code> <code>PostgreSQL</code></p>
+</td>
+</tr>
+</table>
 
 ## Tech stack
 
-| | |
-| :--- | :--- |
-| **Languages** | Java, Python, JavaScript, SQL, C |
-| **Mobile and desktop** | React Native, Expo, JavaFX, Electron |
-| **Backend and data** | FastAPI, PostgreSQL, REST APIs |
-| **Integrations** | Bluetooth LE, CalDAV, Notion, LLM and vision models |
-| **Currently learning** | TypeScript, Spring Boot, Swift |
+**Languages**
+
+<img src="./assets/stack/java.svg" alt="Java" height="34">
+<img src="./assets/stack/python.svg" alt="Python" height="34">
+<img src="./assets/stack/javascript.svg" alt="JavaScript" height="34">
+<img src="./assets/stack/sql.svg" alt="SQL" height="34">
+<img src="./assets/stack/c.svg" alt="C" height="34">
+
+**Mobile and desktop**
+
+<img src="./assets/stack/react-native.svg" alt="React Native" height="34">
+<img src="./assets/stack/expo.svg" alt="Expo" height="34">
+<img src="./assets/stack/javafx.svg" alt="JavaFX" height="34">
+<img src="./assets/stack/electron.svg" alt="Electron" height="34">
+
+**Backend and integrations**
+
+<img src="./assets/stack/fastapi.svg" alt="FastAPI" height="34">
+<img src="./assets/stack/postgresql.svg" alt="PostgreSQL" height="34">
+<img src="./assets/stack/notion.svg" alt="Notion API" height="34">
+<img src="./assets/stack/bluetooth.svg" alt="Bluetooth LE" height="34">
+<img src="./assets/stack/llm.svg" alt="LLMs and vision" height="34">
+
+**Currently learning**
+
+<img src="./assets/stack/typescript.svg" alt="TypeScript" height="34">
+<img src="./assets/stack/spring-boot.svg" alt="Spring Boot" height="34">
+<img src="./assets/stack/swift.svg" alt="Swift" height="34">
 
 ## Off the clock
 

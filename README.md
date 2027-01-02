@@ -24,7 +24,7 @@
 <a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/projects/reelsumer.webp" alt="ReelsumerBot: A Telegram bot that transcribes a Reel, reads the text and code on screen, and files a structured note in Notion by topic." width="400"></a>
 </p>
 
-<p align="center"><strong>Dayly:</strong> <a href="https://dayly.bytrigi.dev">website</a>, <a href="https://github.com/bytrigi/Dayly/releases/latest">Windows download</a>, <a href="https://github.com/bytrigi/Dayly">code</a> &nbsp;·&nbsp; <strong>ReelsumerBot:</strong> <a href="https://github.com/bytrigi/ReelsumerBot">code</a></p>
+<p align="center"><strong>Dayly:</strong> <a href="https://dayly.bytrigi.dev">website</a>, <a href="https://github.com/bytrigi/Dayly">code</a> &nbsp;·&nbsp; <strong>ReelsumerBot:</strong> <a href="https://github.com/bytrigi/ReelsumerBot">code</a></p>
 
 ## In the garage
 

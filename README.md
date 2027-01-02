@@ -12,16 +12,16 @@
 <p align="center">I'm a Multiplatform App Development (DAM) student, and most of my projects start the same way:</p>
 
 <p align="center">
-<img src="./assets/intro/calendar.webp" alt="A calendar that didn't exist: I wanted my iCloud calendar on Windows, so I made Dayly." width="272">
-<img src="./assets/intro/saved.webp" alt="Reels I never went back to: ReelsumerBot turns them into notes I can search." width="272">
-<img src="./assets/intro/gauge.webp" alt="A car dashboard of my own: CoreDash lets me design the gauges my way." width="272">
+<img src="./assets/intro/calendar.webp" alt="A calendar that didn't exist: I wanted my iCloud calendar on Windows, so I made Dayly." width="262">
+<img src="./assets/intro/saved.webp" alt="Reels I never went back to: ReelsumerBot turns them into notes I can search." width="262">
+<img src="./assets/intro/gauge.webp" alt="A car dashboard of my own: CoreDash lets me design the gauges my way." width="262">
 </p>
 
 ## Projects
 
 <p align="center">
-<a href="https://github.com/bytrigi/Dayly"><img src="./assets/projects/dayly.webp" alt="Dayly: An iOS-style calendar with tasks and notes. It syncs both ways with iCloud, including recurring events, and keeps working offline." width="412"></a>
-<a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/projects/reelsumer.webp" alt="ReelsumerBot: A Telegram bot that transcribes a Reel, reads the text and code on screen, and files a structured note in Notion by topic." width="412"></a>
+<a href="https://github.com/bytrigi/Dayly"><img src="./assets/projects/dayly.webp" alt="Dayly: An iOS-style calendar with tasks and notes. It syncs both ways with iCloud, including recurring events, and keeps working offline." width="400"></a>
+<a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/projects/reelsumer.webp" alt="ReelsumerBot: A Telegram bot that transcribes a Reel, reads the text and code on screen, and files a structured note in Notion by topic." width="400"></a>
 </p>
 
 <p align="center"><strong>Dayly:</strong> <a href="https://dayly.bytrigi.dev">website</a>, <a href="https://github.com/bytrigi/Dayly/releases/latest">Windows download</a>, <a href="https://github.com/bytrigi/Dayly">code</a> &nbsp;·&nbsp; <strong>ReelsumerBot:</strong> <a href="https://github.com/bytrigi/ReelsumerBot">code</a></p>
@@ -31,13 +31,15 @@
 What I'm working on now. Most of this code isn't public yet.
 
 <p align="center">
-<img src="./assets/projects/coredash.webp" alt="CoreDash: Shows live engine data from a Bluetooth OBD-II adapter on gauges you design yourself. I&#x27;m also building a community gallery to publish dashboards and find others made for your car." width="412">
-<img src="./assets/projects/spotify-sync.webp" alt="Spotify Local Sync: Keeps the MP3s I play as Spotify local files in step between my computer and my iPhone, through my own server. Files are compared by hash, so only what&#x27;s new gets transferred." width="412">
-<img src="./assets/projects/pitwall.webp" alt="PitWall: Next races, schedules and standings on the desktop, including F1, MotoGP, WEC and WRC. Small Python scrapers fill in where I found no suitable public API." width="412">
-<img src="./assets/projects/wallinted.webp" alt="Wallinted: Takes photos of something you want to sell, writes the listing with AI, and fills in the Wallapop and Vinted forms for you to review before publishing." width="412">
-<img src="./assets/projects/finance.webp" alt="AI finance assistant: Log an expense or ask about your balance in plain language, with Notion as the database." width="412">
-<a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/projects/fit-tracker.webp" alt="Fit Tracker: Shows the day&#x27;s workout and lets me tick off exercises as I go, backed by my own API." width="412"></a>
+<img src="./assets/projects/coredash.webp" alt="CoreDash: Shows live engine data from a Bluetooth OBD-II adapter on gauges you design yourself. I&#x27;m also building a community gallery to publish dashboards and find others made for your car." width="400">
+<img src="./assets/projects/spotify-sync.webp" alt="Spotify Local Sync: Keeps the MP3s I play as Spotify local files in step between my computer and my iPhone, through my own server. Files are compared by hash, so only what&#x27;s new gets transferred." width="400">
+<img src="./assets/projects/pitwall.webp" alt="PitWall: Next races, schedules and standings on the desktop, including F1, MotoGP, WEC and WRC. Small Python scrapers fill in where I found no suitable public API." width="400">
+<img src="./assets/projects/wallinted.webp" alt="Wallinted: Takes photos of something you want to sell, writes the listing with AI, and fills in the Wallapop and Vinted forms for you to review before publishing." width="400">
+<img src="./assets/projects/finance.webp" alt="AI finance assistant: Log an expense or ask about your balance in plain language, with Notion as the database." width="400">
+<a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/projects/fit-tracker.webp" alt="Fit Tracker: Shows the day&#x27;s workout and lets me tick off exercises as I go, backed by my own API." width="400"></a>
 </p>
+
+<p align="center"><strong>Fit Tracker:</strong> <a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App">code</a></p>
 
 ## Tech stack
 
@@ -56,8 +58,8 @@ What I'm working on now. Most of this code isn't public yet.
 ## Off the clock
 
 <p align="center">
-<img src="./assets/off-the-clock/cars.svg" alt="Cars: wrenching and hunting for parts" width="412">
-<img src="./assets/off-the-clock/sim-racing.svg" alt="Sim racing: lap times in Assetto Corsa" width="412">
-<img src="./assets/off-the-clock/beats.svg" alt="Music: making beats and DJing" width="412">
-<img src="./assets/off-the-clock/riazor.svg" alt="Dépor: match days at Riazor" width="412">
+<img src="./assets/off-the-clock/cars.svg" alt="Cars: wrenching and hunting for parts" width="400">
+<img src="./assets/off-the-clock/sim-racing.svg" alt="Sim racing: lap times in Assetto Corsa" width="400">
+<img src="./assets/off-the-clock/beats.svg" alt="Music: making beats and DJing" width="400">
+<img src="./assets/off-the-clock/riazor.svg" alt="Dépor: match days at Riazor" width="400">
 </p>

@@ -2,8 +2,8 @@
 
 <img src="./assets/banner.svg" alt="Adrián Trigo, mobile and backend developer based in A Coruña, Spain" width="100%">
 
-<a href="https://portfolio.bytrigi.dev" target="_blank" rel="noopener noreferrer"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="42"></a>
-<a href="https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356" target="_blank" rel="noopener noreferrer"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="42"></a>
+<a href="https://portfolio.bytrigi.dev"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="42"></a>
+<a href="https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="42"></a>
 <a href="mailto:bytrigi@bytrigi.dev"><img src="./assets/links/email.svg" alt="Email" height="42"></a>
 
 </div>
@@ -24,7 +24,10 @@
 <a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/projects/reelsumer.webp" alt="ReelsumerBot: A Telegram bot that transcribes a Reel, reads the text and code on screen, and files a structured note in Notion by topic." width="420"></a>
 </p>
 
-<p align="center"><strong>Dayly:</strong> <a href="https://dayly.bytrigi.dev">website</a>, <a href="https://github.com/bytrigi/Dayly">code</a> &nbsp;·&nbsp; <strong>ReelsumerBot:</strong> <a href="https://github.com/bytrigi/ReelsumerBot">code</a></p>
+<p align="center">
+<a href="https://dayly.bytrigi.dev"><img src="./assets/links/dayly-website.svg" alt="Dayly website" width="210"></a><a href="https://github.com/bytrigi/Dayly"><img src="./assets/links/dayly-code.svg" alt="Dayly code" width="210"></a>
+<a href="https://github.com/bytrigi/ReelsumerBot"><img src="./assets/links/reelsumer-code.svg" alt="ReelsumerBot code" width="420"></a>
+</p>
 
 ## In the garage
 
@@ -39,7 +42,7 @@ What I'm working on now. Most of this code isn't public yet.
 <a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/projects/fit-tracker.webp" alt="Fit Tracker: Shows the day&#x27;s workout and lets me tick off exercises as I go, backed by my own API." width="420"></a>
 </p>
 
-<p align="right" ><strong>Fit Tracker:</strong> <a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App">code</a></p>
+<p align="right"><a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/links/fit-tracker-code.svg" alt="Fit Tracker code" width="420"></a></p>
 
 ## Tech stack
 

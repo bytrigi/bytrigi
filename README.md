@@ -39,7 +39,7 @@ What I'm working on now. Most of this code isn't public yet.
 <a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App"><img src="./assets/projects/fit-tracker.webp" alt="Fit Tracker: Shows the day&#x27;s workout and lets me tick off exercises as I go, backed by my own API." width="400"></a>
 </p>
 
-<p align="center"><strong>Fit Tracker:</strong> <a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App">code</a></p>
+<p align="right"><strong>Fit Tracker:</strong> <a href="https://github.com/bytrigi/Frontend-Fit-Tracker-App">code</a></p>
 
 ## Tech stack
 

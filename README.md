@@ -1,24 +1,52 @@
-# 💫 About Me:
-🔭 I’m currently studying Multiplatform Development<br>🌱 I’m currently learning Java & Python
+<div align="center">
 
+<img src="./assets/banner.svg" alt="Adrián Trigo, mobile and backend developer based in A Coruña, Spain" width="100%">
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/beats_maffia) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/adrián-trigo-cadaveira-543348356) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adritrg28@gmail.com) 
+<br><br>
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat&logo=css3&logoColor=white) ![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=flat&logo=dart&logoColor=white) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=flat&logo=bootstrap&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat&logo=mysql&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=flat&logo=adobe%20photoshop&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=flat&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat&logo=numpy&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat&logo=git&logoColor=white) ![Arduino](https://img.shields.io/badge/-Arduino-00979D?style=flat&logo=Arduino&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=flat&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat&logo=html5&logoColor=white) ![jQuery](https://img.shields.io/badge/jquery-%230769AD.svg?style=flat&logo=jquery&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=bytrigi&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=bytrigi&theme=highcontrast&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=bytrigi&theme=highcontrast&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0c1117?style=for-the-badge&logo=googlechrome&logoColor=ffb224)](https://portfolio.bytrigi.dev)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0c1117?style=for-the-badge)](https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356)
+[![Email](https://img.shields.io/badge/Email-0c1117?style=for-the-badge&logo=gmail&logoColor=ffb224)](mailto:adritrg28@gmail.com)
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=bytrigi&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+</div>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=bytrigi&limit=5&theme=merko&combine_all_yearly_contributions=true)
+I'm a Multiplatform App Development (DAM) student, and I build software for problems I run into myself: a calendar that didn't exist on Windows, saved Reels I never went back to, a car dashboard I wanted to design my own way.
 
----
-[![](https://visitcount.itsvg.in/api?id=bytrigi&icon=3&color=0)](https://visitcount.itsvg.in)
+## Projects
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### [Dayly](https://github.com/bytrigi/Dayly)
+
+An iOS-style calendar for Windows, with tasks and notes. It syncs both ways with iCloud over CalDAV, including recurring events, and keeps working offline.
+
+`Electron` `React` `IndexedDB` `CalDAV` · [Website](https://dayly.bytrigi.dev) · [Download for Windows](https://github.com/bytrigi/Dayly/releases/latest)
+
+### [ReelsumerBot](https://github.com/bytrigi/ReelsumerBot)
+
+Send it an Instagram Reel or carousel on Telegram and it writes you a structured note in Notion. It transcribes the audio with Whisper, reads the on-screen text and code with a vision model, and files the note by topic.
+
+`Python` `Whisper` `LLM vision` `Telegram API` `Notion API`
+
+## In the garage
+
+What I'm working on now. Most of this code isn't public yet.
+
+- **CoreDash:** turns a phone into a digital dashboard for your car. It reads live engine data from a Bluetooth OBD-II adapter, and a built-in editor lets you design your own gauges. I'm also building a community gallery where drivers can publish their dashboards and find others made for their car.<br>`React Native` `TypeScript` `Bluetooth LE` `OBD-II`
+- **PitWall:** a macOS app with desktop widgets for next races, schedules and standings across nine championships, including F1, MotoGP, WEC and WRC. Small Python scrapers fill in where I found no suitable public API.<br>`Swift` `SwiftUI` `WidgetKit` `Python`
+- **Spotify Local Sync:** keeps the MP3s I play as Spotify local files in step between my computer and my iPhone. It's three pieces: a Spring Boot server, a JavaFX desktop client and a SwiftUI iOS app. They compare files by hash, so only what's new gets transferred.<br>`Java` `Spring Boot` `JavaFX` `SwiftUI`
+- **Wallinted:** takes photos of something you want to sell, writes the listing with AI, and fills in the Wallapop and Vinted forms for you to review before publishing.<br>`React Native` `TypeScript` `LLM vision`
+- **AI finance assistant:** log expenses and ask about your balance by voice or chat, with Notion as the database.<br>`React Native` `Python` `Notion API`
+- **[Fit Tracker](https://github.com/bytrigi/Frontend-Fit-Tracker-App):** follows my daily gym routine, backed by my own API.<br>`React Native` `FastAPI` `PostgreSQL`
+
+## Tech stack
+
+| | |
+| :--- | :--- |
+| **Languages** | Java, Python, JavaScript, SQL, C |
+| **Mobile and desktop** | React Native, Expo, JavaFX, Electron |
+| **Backend and data** | FastAPI, PostgreSQL, REST APIs |
+| **Integrations** | Bluetooth LE, CalDAV, Notion, LLM and vision models |
+| **Currently learning** | TypeScript, Spring Boot, Swift |
+
+## Off the clock
+
+Working on cars, chasing lap times in Assetto Corsa, making beats and DJing, or at Riazor watching Dépor.

@@ -4,15 +4,12 @@
 
 <a href="https://portfolio.bytrigi.dev"><img src="./assets/links/portfolio.svg" alt="Portfolio" height="42"></a>
 <a href="https://www.linkedin.com/in/adri%C3%A1n-trigo-cadaveira-543348356"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="42"></a>
-<a href="mailto:adritrg28@gmail.com"><img src="./assets/links/email.svg" alt="Email" height="42"></a>
+<a href="mailto:bytrigi@bytrigi.dev"><img src="./assets/links/email.svg" alt="Email" height="42"></a>
 
 </div>
 
 <h3 align="center">I build software for problems I run into myself.</h3>
 <p align="center">I'm a Multiplatform App Development (DAM) student, and most of my projects start the same way:</p>
-
-</div>
-</div>
 
 <p align="center">
 <img src="./assets/intro/calendar.webp" alt="A calendar that didn't exist: I wanted my iCloud calendar on Windows, so I made Dayly." width="276">
